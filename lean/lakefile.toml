@@ -1,0 +1,11 @@
+name = "lychrel"
+version = "0.1.0"
+defaultTargets = ["Lychrel"]
+
+[[lean_lib]]
+name = "Lychrel"
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
